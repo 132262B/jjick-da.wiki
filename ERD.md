@@ -1,9 +1,8 @@
 ## ERD
 <img width="100%" alt="tomcat" src="https://user-images.githubusercontent.com/75984011/204812461-b4f56005-0d40-4882-adda-3cd6a1e2e67d.png">
 
-
-![image](https://user-images.githubusercontent.com/75984011/205596015-ef2dfc7b-bc07-41a1-a87d-222b3e958e12.png)
-
+## LIST
+![image](https://user-images.githubusercontent.com/75984011/205596274-ff7bf096-719d-4d6d-8fbb-fc9a8d41cb17.png)
 
 
 
