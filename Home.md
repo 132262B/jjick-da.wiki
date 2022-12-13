@@ -1,7 +1,7 @@
 <img width="100%" alt="찍다 메인 화면" src="https://user-images.githubusercontent.com/75984011/202119283-ffa74ca2-28f8-45d0-aeeb-13d66703b84a.png">
 
 
-# 목차
+# Wiki
 [0. Wiki Main](https://github.com/132262B/jjick-da/wiki) <br>
 [1. API Doc](https://github.com/132262B/jjick-da/wiki/API-DOC) <br>
 [2. Architecture](https://github.com/132262B/jjick-da/wiki/Architecture) <br>
