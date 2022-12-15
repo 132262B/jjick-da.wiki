@@ -1,4 +1,9 @@
 ## ERD
+
+아래 ERD는 데이터 흐름을 보기 위해, 관계도를 표현한 것이지 __FOREIGN KEY__ 를 사용하지 않았습니다.
+
+자세한 DDL은 [여기서](https://github.com/132262B/jjick-da/blob/main/src/main/resources/db/DDL.sql) 확인하실 수 있습니다.
+
 <img width="100%" alt="tomcat" src="https://user-images.githubusercontent.com/75984011/204812461-b4f56005-0d40-4882-adda-3cd6a1e2e67d.png">
 
 ## LIST
